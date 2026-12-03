@@ -1,0 +1,31 @@
+{
+  "site": "yogabali",
+  "industry": "yoga-school",
+  "style": {
+    "primary": "#13 Contemporary Editorial",
+    "supporting": ["#60 Typography-First"],
+    "layout": ["#61 Magazine Grid Layout"],
+    "interaction": ["#71 Micro-interaction-Driven"]
+  },
+  "fonts": ["Futura"],
+  "palette": ["#5d4b40", "#d8d1b2", "#9bcfd0", "#f6f4ee", "#ffffff"],
+  "hero": "full-width original ocean shala photograph beneath a sand header, large thin Futura title anchored lower-left and next training date lower-right",
+  "sections": [
+    "immersive ocean shala image hero",
+    "three unequal program image columns",
+    "training split with eight method principles and credential seals",
+    "dates and transparent price ledger",
+    "retreat landscape with concise options",
+    "online and private practice split",
+    "founder portrait and biography composition",
+    "four-tile Bali magazine gallery",
+    "dark method board with compact experience principles",
+    "three concise testimonial excerpts",
+    "two-column accessible FAQ accordions",
+    "contact close with compact footer"
+  ],
+  "motifs": ["segmented colour-wheel geometry from the original Yoga Bali logo"],
+  "components": ["HeroMedia", "ProgramGrid", "PriceLedger", "ExperienceGrid", "FaqAccordion", "FooterHeight"],
+  "header": "sticky sand header, original colour-wheel logo left, six anchor links and registration action right; in-flow expanding mobile menu",
+  "footer": "compact warm brown with original logo, internal links, contact and social actions"
+}

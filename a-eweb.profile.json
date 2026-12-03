@@ -1,0 +1,57 @@
+{
+  "site": "yogabali",
+  "originalUrl": "https://yogabali.com/",
+  "originalDomain": "yogabali.com",
+  "siteType": "single-page",
+  "industry": "yoga-school",
+  "autoDeploy": false,
+  "homePageLocked": false,
+  "fonts": {
+    "logoFont": "Futura",
+    "allowed": ["Futura", "futura"],
+    "maxFamilies": 1
+  },
+  "colours": {
+    "brand": ["#5d4b40", "#d8d1b2"],
+    "maxBrandColours": 2
+  },
+  "header": {
+    "behaviour": "sticky",
+    "navMinPx": 16
+  },
+  "layout": {
+    "maxSideMarginPx": 56,
+    "maxSectionPaddingPx": 48,
+    "maxFooterVh": 0.4,
+    "footerFitsWithLastSection": true,
+    "sectionsFitOneScreen": "single-page",
+    "exemptSelectors": []
+  },
+  "content": {
+    "copy": "short",
+    "allowEyebrows": false,
+    "allowNumberLabels": false
+  },
+  "motion": {
+    "scrollAnimations": "subtle",
+    "allowPinnedSections": false,
+    "allowCursorEffects": false,
+    "heroVideoControls": false
+  },
+  "images": {
+    "allowGeneratedImages": false
+  },
+  "design": {
+    "primary": "#13 Contemporary Editorial",
+    "supporting": ["#60 Typography-First"],
+    "layout": ["#61 Magazine Grid Layout"],
+    "interaction": ["#71 Micro-interaction-Driven"]
+  },
+  "notes": [
+    "Original Futura font files are self-hosted and used for all text.",
+    "Only original Yoga Bali images are used.",
+    "Header menu order matches the page: Ausbildung, Termine, Retreats, Online & Privat, Beate, Bali erleben.",
+    "Inter-section gaps are zero; internal grid gaps use 5px.",
+    "No section eyebrows, slideshow counters, playback controls, pinned sections, or cursor effects."
+  ]
+}
